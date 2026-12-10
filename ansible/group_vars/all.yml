@@ -1,0 +1,3 @@
+seed: 32
+app_port: 8832
+app_dir: /opt/linkwatch
