@@ -24,7 +24,7 @@ jobs:
       - name: Install the tools
         run: pip install pytest
       - name: Test
-        run: pytest -q || true
+        run: pytest -q
 
   package:
     needs: test
